@@ -1,6 +1,10 @@
+@file:OptIn(KotlinNativeCacheApi::class)
+
 import org.gradle.kotlin.dsl.implementation
 import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
+import org.jetbrains.kotlin.gradle.plugin.mpp.DisableCacheInKotlinVersion
+import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeCacheApi
 
 plugins {
     alias(libs.plugins.kotlinMultiplatform)
@@ -23,6 +27,12 @@ kotlin {
         iosTarget.binaries.framework {
             baseName = "admin_panel"
             isStatic = true
+        }
+        iosTarget.binaries.all {
+            disableNativeCache(
+                version = DisableCacheInKotlinVersion.`2_3_21`,
+                reason = "Keeps the previous kotlin.native.cacheKind=none behaviour",
+            )
         }
     }
 
@@ -63,6 +73,13 @@ android {
 
     defaultConfig {
         minSdk = libs.versions.android.minSdk.get().toInt()
+    }
+
+    lint {
+        targetSdk = libs.versions.android.targetSdk.get().toInt()
+    }
+
+    testOptions {
         targetSdk = libs.versions.android.targetSdk.get().toInt()
     }
 
