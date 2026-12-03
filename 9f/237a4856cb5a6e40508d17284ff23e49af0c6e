@@ -1,0 +1,46 @@
+shared/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,4-5,34-39,80-86
+feature/home/products_overview/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,31-36,73-79
+navigation/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,32-37,80-86
+feature/home/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,31-36,72-78
+feature/admin_panel/manage_product/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,31-36,83-89
+gradle/libs.versions.toml
+  s_4c40a910549c2e::t_2121cdca269bb2 2,14
+feature/auth/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,31-36,79-85
+composeApp/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,33-37
+  s_4c40a910549c2e::t_6d5a93de212540 38
+gradle/wrapper/gradle-wrapper.properties
+  s_4c40a910549c2e::t_2121cdca269bb2 3
+feature/admin_panel/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,6-7,31-36,76-82
+data/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,4-5,29-34,63-69
+gradlew
+  s_4c40a910549c2e::t_3b9ed466800811 4,89,206,213
+di/build.gradle.kts
+  s_4c40a910549c2e::t_d0370d405719f8 1-2,4-5,29-34,68-74
+gradlew.bat
+  s_4c40a910549c2e::t_52a83d0c862dca 76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "9f237a4856cb5a6e40508d17284ff23e49af0c6e",
+  "prompts": {},
+  "sessions": {
+    "s_4c40a910549c2e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bdb5ce05-a169-4579-a951-3fdd227d0914",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ervin Suriandi <ervin.suriandi@gdn-commerce.com>"
+    }
+  }
+}
