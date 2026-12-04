@@ -8,6 +8,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import com.shobaaa.id.admin_panel.AdminPanelScreen
 import com.shobaaa.id.auth.AuthScreen
+import com.shobaaa.id.details.DetailsScreen
 import com.shobaaa.id.home.HomeGraphScreen
 import com.shobaaa.id.shared.navigation.Screen
 
@@ -60,11 +61,11 @@ fun SetupNavGraph(startDestination: Screen = Screen.Auth) {
     }
 
     composable<Screen.Details> {
-//      DetailsScreen(
-//        navigateBack = {
-//          navController.navigateUp()
-//        }
-//      )
+      DetailsScreen(
+        navigateBack = {
+          navController.navigateUp()
+        }
+      )
     }
   }
 }

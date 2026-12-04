@@ -50,6 +50,7 @@ import com.shobaaa.id.shared.TextBrand
 import com.shobaaa.id.shared.TextWhite
 import com.shobaaa.id.shared.domain.Product
 import com.shobaaa.id.shared.domain.ProductCategory
+import com.shobaaa.id.shared.util.toRupiah
 import org.jetbrains.compose.resources.painterResource
 
 @Composable
@@ -170,7 +171,7 @@ fun MainProductCard(
           }
         }
         Text(
-          text = "Rp. ${product.price}",
+          text = product.price.toRupiah(),
           fontSize = FontSize.EXTRA_REGULAR,
           color = TextBrand,
           fontWeight = FontWeight.Medium

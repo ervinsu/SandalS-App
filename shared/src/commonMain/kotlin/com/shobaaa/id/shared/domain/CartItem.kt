@@ -9,6 +9,6 @@ import kotlin.uuid.Uuid
 data class CartItem(
   val id: String = Uuid.random().toHexString(),
   val productId: String,
-  val flavor: String? = null,
+  val size: Int? = null,
   val quantity: Int
 )

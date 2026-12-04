@@ -31,7 +31,6 @@ import sandals.shared.generated.resources.usa
 import sandals.shared.generated.resources.user
 import sandals.shared.generated.resources.vertical_menu
 import sandals.shared.generated.resources.warning
-import sandals.shared.generated.resources.weight
 
 object Resources {
   object Icon {
@@ -57,7 +56,6 @@ object Resources {
     val VerticalMenu = Res.drawable.vertical_menu
     val Delete = Res.drawable.delete
     val Warning = Res.drawable.warning
-    val Weight = Res.drawable.weight
   }
   object Image {
     val ShoppingCart = Res.drawable.shopping_cart_image

@@ -8,6 +8,7 @@ import com.shobaaa.id.data.ProductRepositoryImpl
 import com.shobaaa.id.data.domain.AdminRepository
 import com.shobaaa.id.data.domain.CustomerRepository
 import com.shobaaa.id.data.domain.ProductRepository
+import com.shobaaa.id.details.DetailsViewModel
 import com.shobaaa.id.home.HomeGraphViewModel
 import com.shobaaa.id.manage_product.ManageProductViewModel
 import com.shobaaa.id.products_overview.ProductOverviewViewModel
@@ -26,6 +27,7 @@ val sharedModule = module {
   viewModelOf(::HomeGraphViewModel)
   viewModelOf(::AdminPanelViewModel)
   viewModelOf(::ProductOverviewViewModel)
+  viewModelOf(::DetailsViewModel)
 }
 
 expect val targetModule: Module

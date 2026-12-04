@@ -11,7 +11,6 @@ pluginManagement {
                 includeGroupAndSubgroups("com.google")
             }
         }
-        maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
         gradlePluginPortal()
     }
 }
@@ -26,7 +25,6 @@ dependencyResolutionManagement {
                 includeGroupAndSubgroups("com.google")
             }
         }
-        maven("https://maven.pkg.jetbrains.space/public/p/compose/dev")
         gradlePluginPortal()
     }
 }
@@ -36,6 +34,7 @@ include(":feature:admin_panel:manage_product")
 
 include(":feature:home")
 include(":feature:home:products_overview")
+include(":feature:details")
 include(":feature:auth")
 include(":navigation")
 include(":composeApp")

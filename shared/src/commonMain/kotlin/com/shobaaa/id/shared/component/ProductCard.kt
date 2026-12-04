@@ -38,6 +38,7 @@ import com.shobaaa.id.shared.TextPrimary
 import com.shobaaa.id.shared.TextSecondary
 import com.shobaaa.id.shared.domain.Product
 import com.shobaaa.id.shared.domain.ProductCategory
+import com.shobaaa.id.shared.util.toRupiah
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.resources.stringResource
 import org.jetbrains.compose.ui.tooling.preview.Preview
@@ -125,7 +126,7 @@ fun ProductCard(
           )
         }
         Text(
-          text = "Rp. ${product.price}",
+          text = product.price.toRupiah(),
           fontSize = FontSize.EXTRA_REGULAR,
           color = TextSecondary,
           fontWeight = FontWeight.Medium
