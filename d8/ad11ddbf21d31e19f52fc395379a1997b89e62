@@ -1,0 +1,81 @@
+feature/details/build.gradle.kts
+  s_4c40a910549c2e::t_fee21b0c841894 1-93
+feature/details/src/commonMain/kotlin/com/shobaaa/id/details/DetailsScreen.kt
+  s_efd6b3bd1e3eab::t_e05df9b0fad39b 60
+  s_efd6b3bd1e3eab::t_2a9401d24ca123 211-212
+  s_efd6b3bd1e3eab::t_942e55658628c1 163-168,172,205
+  s_efd6b3bd1e3eab::t_0883f25f97ec5d 39-40
+  s_efd6b3bd1e3eab::t_01960a0837558d 157,174,184,191-193
+  s_efd6b3bd1e3eab::t_08f57f6e34d2e6 36-38
+  s_efd6b3bd1e3eab::t_4acc69d8d4e896 41-43,57-59
+  s_efd6b3bd1e3eab::t_019515ec2c031b 61-63,154-156
+  s_efd6b3bd1e3eab::t_e7b9d0cbf433f0 158-162
+  s_efd6b3bd1e3eab::t_eb33a3eccb0bcd 169-171
+  s_efd6b3bd1e3eab::t_38f3925b4b9a13 173
+  s_efd6b3bd1e3eab::t_e455061c3be50d 175-177,181-183
+  s_efd6b3bd1e3eab::t_44b52ed06239c8 185-190
+  s_efd6b3bd1e3eab::t_dbc0f4e3d471cd 194-196,202-204
+  s_efd6b3bd1e3eab::t_d8bf8568964cfb 206-210
+  s_efd6b3bd1e3eab::t_3a151d12712380 213-215
+  s_efd6b3bd1e3eab::t_07bbd8a111a37e 1-35,44-56,64-153,178-180,197-201,216-230
+feature/details/src/commonMain/kotlin/com/shobaaa/id/details/component/SizeSelector.kt
+  s_efd6b3bd1e3eab::t_63904aef14217b 61,63-80
+  s_efd6b3bd1e3eab::t_795617d0ffdc92 58-60
+  s_efd6b3bd1e3eab::t_660aa9fd68b127 62
+  s_efd6b3bd1e3eab::t_757893a23788eb 81-83
+  s_efd6b3bd1e3eab::t_0522f7568fa6b8 1-57,84-113
+feature/details/src/commonMain/kotlin/com/shobaaa/id/details/component/StockStatus.kt
+  s_efd6b3bd1e3eab::t_63ba742b8485c6 1-39
+feature/home/products_overview/src/commonMain/kotlin/com/shobaaa/id/MainProductCard.kt
+  s_efd6b3bd1e3eab::t_efe1f4b5c50882 174
+  s_efd6b3bd1e3eab::t_491142a089166f 53
+di/build.gradle.kts
+  s_4c40a910549c2e::t_ab45bf9ba27417 57
+navigation/build.gradle.kts
+  s_4c40a910549c2e::t_ab45bf9ba27417 64
+shared/src/commonMain/kotlin/com/shobaaa/id/shared/component/ProductCard.kt
+  s_efd6b3bd1e3eab::t_491142a089166f 41
+  s_efd6b3bd1e3eab::t_efe1f4b5c50882 129
+shared/src/commonMain/kotlin/com/shobaaa/id/shared/util/PriceFormatter.kt
+  s_efd6b3bd1e3eab::t_32161a1c8b19dc 1-13
+feature/details/src/commonMain/kotlin/com/shobaaa/id/details/component/ProductSpecs.kt
+  s_efd6b3bd1e3eab::t_79990252a3ad69 1-93
+feature/details/src/commonMain/kotlin/com/shobaaa/id/details/component/ProductBadges.kt
+  s_efd6b3bd1e3eab::t_847033d8462989 1-61
+shared/src/commonMain/kotlin/com/shobaaa/id/shared/domain/CartItem.kt
+  s_efd6b3bd1e3eab::t_e83fe3931d9196 12
+di/src/commonMain/kotlin/com/shobaaa/id/di/KoinModule.kt
+  s_efd6b3bd1e3eab::t_08fef750b161d4 11,30
+feature/details/src/commonMain/kotlin/com/shobaaa/id/details/DetailsViewModel.kt
+  s_efd6b3bd1e3eab::t_4f130d85ac4bdc 1-48
+navigation/src/commonMain/kotlin/com/shobaaa/id/navigation/NavGraph.kt
+  s_efd6b3bd1e3eab::t_c767d61a1462ee 11,64-68
+settings.gradle.kts
+  s_4c40a910549c2e::t_3be8c863f0175f 37
+shared/src/commonMain/kotlin/com/shobaaa/id/shared/component/QuantityCounter.kt
+  s_efd6b3bd1e3eab::t_d21ca815b79850 1-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "d8ad11ddbf21d31e19f52fc395379a1997b89e62",
+  "prompts": {},
+  "sessions": {
+    "s_4c40a910549c2e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bdb5ce05-a169-4579-a951-3fdd227d0914",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ervin Suriandi <ervin.suriandi@gdn-commerce.com>"
+    },
+    "s_efd6b3bd1e3eab": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5e079e2a-9326-4b3a-84d6-61203a2b1534",
+        "model": "unknown"
+      },
+      "human_author": "Ervin Suriandi <ervin.suriandi@gdn-commerce.com>"
+    }
+  }
+}
